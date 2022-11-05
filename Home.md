@@ -10,7 +10,7 @@ todo
 ## making texture scenes
 
 ### Generator function
-Aniseed detects if there is a generator function, and runs them on Pressing the Generate button in the UI.
+Aniseed detects if there is a generator function, and runs them when pressing the Generate button in the UI.
 ```GDScript
 func generate() -> void:
 ```
@@ -33,4 +33,3 @@ Export variables must be typed for Aniseed to commit parameter values correctly 
 ```GDScript
 export var thickness_min := 0.1
 ```
-todo
