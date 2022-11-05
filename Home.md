@@ -9,6 +9,14 @@ todo
 
 ## making texture scenes
 
+### Generator function
+Aniseed detects if there is a generator function, and runs them on Pressing the Generate button in the UI.
+```GDScript
+func generate() -> void:
+```
+Aniseed also displays a green G on the Layer in the UI.
+
+
 ### testing:
 Detecting being run in F6 (run scene) mode:
 
