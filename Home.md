@@ -16,7 +16,7 @@ func generate() -> void:
 ```
 Aniseed also displays a green G on the Layer in the UI.
 
-![layer_generator_icon](https://user-images.githubusercontent.com/7987797/200094366-5f0830f5-0c93-4a8c-bace-68b465d53d86.png | width=298)
+<img src="https://user-images.githubusercontent.com/7987797/200094366-5f0830f5-0c93-4a8c-bace-68b465d53d86.png" width=200% height=200%>
 
 ### testing:
 Detecting being run in F6 (run scene) mode:
