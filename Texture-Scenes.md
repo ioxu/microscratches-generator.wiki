@@ -21,9 +21,9 @@ export var thickness_min : float = 0.1
 
 
 
-## testing:
-Detecting being run in F6 (run scene) mode:
-
+## testing
+You can run texture scenes for testing outside of the rest of the Aniseed program by switching logic if the scene is run using `F6`.
+You can detect your scene being run in `F6` (run scene) mode like this:
 ```GDscript
 func is_f6(node:Node):
 	# https://github.com/godotengine/godot/issues/28230
