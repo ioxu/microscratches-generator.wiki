@@ -1,11 +1,17 @@
 microscratches-generator 
 # **Aniseed**
 ## usage
-todo
 ### (un)filtering and (over)sampling
-todo
 ## renderer shader implementations
-- vector2 and rotation export modes
+### Godot Spatial Material
+### Blender Cycles
+### Eevee
+Anisotropic specular not supported
+### Arnold
+### Unreal Material
+### OSL
+### Appleseed
+### LuxCore
 
 ## making texture scenes
 
