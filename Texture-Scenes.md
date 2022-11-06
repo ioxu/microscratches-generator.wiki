@@ -14,6 +14,16 @@ Export variables must be typed for Aniseed to set variables correctly on the Tex
 ```GDScript
 export var thickness_min := 0.1
 ```
+or 
+```GDScript
+export(float) var thickness_min := 0.1 
+```
+but, for some reason, not:
+```GDScript
+export var thickness_min : float = 0.1 
+```
+
+
 
 ## testing:
 Detecting being run in F6 (run scene) mode:
