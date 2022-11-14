@@ -1,8 +1,6 @@
 # Usage
 ## (un)filtered and (over)sampled
 
-&delta;
-
 * no mip maps/biased mipmaps
 * more direct/camera samples
 * switch secondary specular rays
